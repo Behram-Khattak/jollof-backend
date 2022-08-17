@@ -1,8 +1,8 @@
 {
   "private": true,
   "scripts": {
-    "build": "webpack",
-    "dev": "npm run development",
+    "build": "node init && webpack",
+    "dev": "node init && npm run development",
     "development": "cross-env NODE_ENV=development node_modules/webpack/bin/webpack.js --progress --hide-modules --config=webpack.config.js",
     "hot": "cross-env NODE_ENV=development node_modules/webpack-dev-server/bin/webpack-dev-server.js --inline --hot --disable-host-check --config=webpack.config.js",
     "prod": "npm run production",
